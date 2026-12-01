@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "187362570600",
+    "project_id": "rcpp-88e9a",
+    "storage_bucket": "rcpp-88e9a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:187362570600:android:d9d794b12762668056a6dd",
+        "android_client_info": {
+          "package_name": "com.example.rcppstudyresources"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD63XPX3R2Ubck54AOY6pwwm5Keg5W1CpQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
